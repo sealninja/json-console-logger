@@ -29,7 +29,7 @@
   "devDependencies": {
     "@dr.pogodin/eslint-configs": "0.4.0",
     "eslint": "9.39.2",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "eslint-plugin-prettier": "5.5.7",
     "jest": "30.5.2",
     "prettier": "3.10.1"
